@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="dshbw-icon-body" x1="7" y1="8" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5B95FF"/>
+      <stop offset="1" stop-color="#2D63EA"/>
+    </linearGradient>
+    <linearGradient id="dshbw-icon-paper" x1="8" y1="5" x2="27" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A9C9FF"/>
+      <stop offset="1" stop-color="#6EA4FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M8.5 9.5V8.3A2.8 2.8 0 0 1 11.3 5.5h11.4a2.8 2.8 0 0 1 2.8 2.8v1.2" fill="url(#dshbw-icon-paper)"/>
+  <rect x="5" y="9.5" width="26" height="21" rx="6" fill="url(#dshbw-icon-body)"/>
+  <path d="M9.2 15.2h7.1" fill="none" stroke="#FFFFFF" stroke-opacity=".64" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="20.4" y="15" width="10.6" height="10" rx="3.5" fill="#F5F8FF"/>
+  <circle cx="25.7" cy="20" r="2.25" fill="#2D63EA"/>
+  <path d="M25.7 18.2v3.6" fill="none" stroke="#FFFFFF" stroke-opacity=".92" stroke-width="1.05" stroke-linecap="round"/>
+</svg>

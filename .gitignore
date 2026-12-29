@@ -1,0 +1,10 @@
+*.zip
+/dsh-balance-widget-*/
+/preview.cjs
+/preview.png
+node_modules/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
